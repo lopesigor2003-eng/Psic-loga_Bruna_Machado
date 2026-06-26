@@ -1,0 +1,6 @@
+{
+  "name": "Bruna Machado - Psicóloga de Mulheres",
+  "description": "Bruna Machado - Psicóloga de Mulheres oferece psicoterapia online e de casal em Criciúma. Um espaço seguro e acolhedor para desenvolver autoestima, lidar com emoções e transformar relacionamentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

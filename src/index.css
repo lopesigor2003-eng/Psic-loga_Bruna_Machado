@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Montserrat", system-ui, sans-serif;
+  
+  /* Geometric Balance Color Palette Mapping */
+  --color-rose-pastel: #C5A28E; /* Gold Muted */
+  --color-rose-light: #FFFFFF; /* White */
+  --color-rose-deep: #2D2A26;  /* Stone 800 */
+  --color-sage-pastel: #5D5954; /* Stone 600 */
+  --color-sage-light: #F0F7F4;  /* Green Pastel */
+  --color-sage-deep: #2D2A26;   /* Stone 800 */
+  --color-warm-cream: #FDF2F2;  /* Rose Pastel / primary background */
+  --color-charcoal-green: #2D2A26; /* Stone 800 */
+
+  /* Direct geometric color helper variables */
+  --color-gold-muted: #C5A28E;
+  --color-stone-800: #2D2A26;
+  --color-stone-600: #5D5954;
+  --color-rose-bg: #FDF2F2;
+  --color-green-bg: #F0F7F4;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Foco visível e acessível para navegação por teclado */
+*:focus-visible {
+  outline: 3px solid #C5A28E;
+  outline-offset: 2px;
+}
+
+/* Garante contraste adequado no scroll */
+::selection {
+  background-color: #C5A28E;
+  color: #FFFFFF;
+}
+
