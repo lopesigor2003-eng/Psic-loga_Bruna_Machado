@@ -87,7 +87,7 @@ export const TESTIMONIALS: Testimonial[] = [
   {
     id: 'suelen',
     name: 'Suelen Possamai',
-    avatar: 'https://lh3.googleusercontent.com/a-/ALV-UjXcOXc96XIRftC36y9iwy6fo0VnOCjbXPgHZjafZiTR5nRKuI=w36-h36-p-rp-mo-br100',
+    avatar: 'https://lh3.googleusercontent.com/a-/ALV-UjXcOXc96XIRftC36y9iwy6fo0VnOCjbXPgHZjafZiTR5nRKuI0=w36-h36-p-rp-mo-br100',
     rating: 5,
     quote: 'Minha experiência com a Bruna até aqui foi maravilhosa… e realmente é como ela fala: a sua mudança vai influenciar no comportamento do outro, de fato! Meu relacionamento melhorou muito, aprendi a me posicionar no momento certo, falar quando devo… e tudo isso refletiu também para chegar (próximo) da minha melhor versão! Sei que tem muito aprendizado pela frente, muito desenvolvimento, muitos traumas para serem curados! Mas sou extremamente grata por tudo que vivi até aqui! Quem tiver oportunidade de fazer, faça! Faça por você ♥️'
   },
